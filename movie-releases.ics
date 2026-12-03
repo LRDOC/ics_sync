@@ -19,52 +19,8 @@ DESCRIPTION:Movie: The Man with the Bag\nRuntime: 111 min\nDirector: Adam S
 URL:https://www.themoviedb.org/movie/1137888
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb:1078446
-DTSTAMP:20261203T005117Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Violent Night 2 — In Theatres
-STATUS:CANCELLED
-DESCRIPTION:Movie: Violent Night 2\nRuntime: 110 min\nDirector: Tommy Wirko
- la\nGenre: Action\, Comedy\nRating: R\n\nWhen Santa forgets the true meanin
- g of Christmas\, he finds himself in the heart of a lively mall community i
- n desperate need of his help. Sapped of his magic\, he’ll need another way 
- to take on the goons threatening the mall\, and time is running out. Santa 
- has to rediscover his faith in goodness and call in some last-minute reinfo
- rcements from the one person no baddie wants to tangle with: Mrs. Claus.
-URL:https://www.violentnightmovie.com
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb:1452168
-DTSTAMP:20261203T005117Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Behemoth! — In Theatres
-STATUS:CANCELLED
-DESCRIPTION:Movie: Behemoth!\nRuntime: 127 min\nDirector: Tony Gilroy\nGenr
- e: Music\, Drama\nRating: R\n\nGifted cellist Alex Serian returns home to L
- os Angeles after 20 years on the road. Music\, which has been the constant\
- , all-consuming river of his life\, begins to carry Alex on an adventure th
- at will change him forever.
-URL:https://www.searchlightpictures.com/behemoth
-END:VEVENT
-BEGIN:VEVENT
-UID:tmdb:940009
-DTSTAMP:20261203T005117Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Ray Gunn — In Theatres
-STATUS:CANCELLED
-DESCRIPTION:Movie: Ray Gunn\nRuntime: 120 min\nDirector: Brad Bird\nGenre: 
- Animation\, Science Fiction\, Crime\, Mystery\nRating: PG\n\nIn Metropia\, 
- a gigantic city in an alternate future as seen from 1939\, private eye Raym
- ond Gunn is drawn into a case involving aliens\, murder and a multimedia st
- ar named Venus Nova.
-URL:https://www.netflix.com/title/81756797
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb:1391239
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:The Debut — In Theatres
@@ -78,7 +34,7 @@ URL:https://a24films.com/films/the-debut
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1408207
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Zero A.D.: The Birth of Christ — In Theatres
@@ -91,7 +47,7 @@ URL:https://www.angel.com/movies/zero-ad
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1003596
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Avengers: Doomsday — In Theatres
@@ -104,7 +60,7 @@ URL:https://movies.disney.com/avengers-doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1170608
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three — In Theatres
@@ -121,7 +77,7 @@ URL:https://www.dunemovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1300926
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:The Angry Birds Movie 3 — In Theatres
@@ -133,7 +89,7 @@ URL:https://www.angrybirds.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1260649
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World — In Theatres
@@ -146,7 +102,7 @@ URL:https://jumanji.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1421903
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Werwulf — In Theatres
@@ -157,7 +113,7 @@ URL:https://www.focusfeatures.com/werwulf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1372443
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Mr. Irrelevant — In Theatres
@@ -171,7 +127,7 @@ URL:https://www.mrirrelevant.film
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1600653
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The 12 Dates of Christmas — In Theatres
@@ -184,7 +140,7 @@ URL:https://www.themoviedb.org/movie/1600653
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1492198
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Artificial — In Theatres
@@ -199,7 +155,7 @@ URL:https://www.neonrated.com/film/artificial
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:701244
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take — In Theatres
@@ -210,7 +166,7 @@ URL:https://www.netflix.com/title/81289270
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1440769
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Beekeeper 2 — In Theatres
@@ -222,7 +178,7 @@ URL:https://www.amazon.com/salp/beekeeper?hhf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1384758
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point — In Theatres
@@ -236,7 +192,7 @@ URL:https://movies.disney.com/ice-age-boiling-point
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1147572
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew — In Theatres
@@ -249,7 +205,7 @@ URL:https://narniafilm.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1497464
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto — In Theatres
@@ -264,7 +220,7 @@ URL:https://www.pixar.com/gatto
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1401586
-DTSTAMP:20261203T005117Z
+DTSTAMP:20261203T023210Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 — In Theatres
