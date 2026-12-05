@@ -18,7 +18,7 @@ URL:https://www.netflix.com/title/82004845
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1391239
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:The Debut — In Theatres
@@ -32,7 +32,7 @@ URL:https://a24films.com/films/the-debut
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1515392
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Bad Day — In Theatres
@@ -43,7 +43,7 @@ URL:https://www.netflix.com/title/81481306
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1630464
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Clarissa — In Theatres
@@ -59,7 +59,7 @@ URL:https://www.neonrated.com/film/clarissa
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1389765
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Batman: Knightfall Part 2: Knightquest — In Theatres
@@ -74,7 +74,7 @@ URL:https://www.warnerbros.com/movies/batman-knightfall-part-2-knightquest
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1003596
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Avengers: Doomsday — In Theatres
@@ -87,7 +87,7 @@ URL:https://movies.disney.com/avengers-doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1170608
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three — In Theatres
@@ -104,7 +104,7 @@ URL:https://www.dunemovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1300926
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:The Angry Birds Movie 3 — In Theatres
@@ -116,7 +116,7 @@ URL:https://www.angrybirds.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1260649
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World — In Theatres
@@ -129,7 +129,7 @@ URL:https://jumanji.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1421903
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Werwulf — In Theatres
@@ -140,7 +140,21 @@ URL:https://www.focusfeatures.com/werwulf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1372443
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Mr. Irrelevant — In Theatres
+DESCRIPTION:Movie: Mr. Irrelevant\nRuntime: 125 min\nDirector: Jonathan Lev
+ ine\nGenre: Drama\nRating: PG-13\n\nThe last player selected in the 1983 NF
+ L draft by the New York Giants\, underdog John Tuggle defies expectations o
+ n and off the field for head coach Bill Parcells\, his newfound love\, and 
+ his team\, proving that remarkable hope and perseverance can transcend even
+  the greatest challenges.
+URL:https://www.mrirrelevant.film
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb:1372443
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Mr. Irrelevant — In Theatres
@@ -154,7 +168,7 @@ URL:https://www.mrirrelevant.film
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1600653
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The 12 Dates of Christmas — In Theatres
@@ -167,7 +181,7 @@ URL:https://www.themoviedb.org/movie/1600653
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1492198
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Artificial — In Theatres
@@ -182,7 +196,7 @@ URL:https://www.neonrated.com/film/artificial
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:701244
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take — In Theatres
@@ -193,7 +207,7 @@ URL:https://www.netflix.com/title/81289270
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1440769
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Beekeeper 2 — In Theatres
@@ -205,7 +219,7 @@ URL:https://www.amazon.com/salp/beekeeper?hhf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1520592
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:River — In Theatres
@@ -219,10 +233,11 @@ URL:https://www.universalpictures.com/movies/river
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:621304
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Children of Blood and Bone — In Theatres
+STATUS:CANCELLED
 DESCRIPTION:Movie: Children of Blood and Bone\nRuntime: 146 min\nDirector: 
  Gina Prince-Bythewood\nGenre: Fantasy\, Adventure\n\nIn the world of Orïsha
  \, a young woman goes on a quest to reclaim the magic that was violently st
@@ -232,7 +247,7 @@ URL:https://www.childrenofbloodandbone.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1442761
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Slayground — In Theatres
@@ -246,7 +261,7 @@ URL:https://a24films.com/films/slayground
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1384758
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point — In Theatres
@@ -260,7 +275,7 @@ URL:https://movies.disney.com/ice-age-boiling-point
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1147572
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew — In Theatres
@@ -273,7 +288,7 @@ URL:https://narniafilm.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1497464
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto — In Theatres
@@ -288,7 +303,22 @@ URL:https://www.pixar.com/gatto
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1297467
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Exorcist: Martyrs — In Theatres
+DESCRIPTION:Movie: The Exorcist: Martyrs\nRuntime: Unknown\nDirector: Mike 
+ Flanagan\nGenre: Horror\nRating: R\n\nThirteen years ago\, New York City de
+ tective Julie Miller ended the terror reign of satanic serial killer Father
+  Sunday. The case made her a hero\, and she has thrown herself into her wor
+ k ever since. Now a new killer scrawls her name in an altar boy's blood on 
+ the walls of a church crypt\, dragging her back into the darkness she belie
+ ved she had buried with him.
+URL:https://www.universalpictures.com/movies/the-exorcist-martyrs
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb:1297467
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs — In Theatres
@@ -303,7 +333,7 @@ URL:https://www.universalpictures.com/movies/the-exorcist-martyrs
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1401586
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 — In Theatres
@@ -319,7 +349,19 @@ URL:https://www.sonicthehedgehogmovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:458896
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The Nightingale — In Theatres
+DESCRIPTION:Movie: The Nightingale\nRuntime: Unknown\nDirector: Michael Mor
+ ris\nGenre: Drama\n\nTwo sisters are forced to embark on separate courageou
+ s\, dangerous paths in a fight for survival and freedom during World War II
+ .
+URL:https://thenightingale.movie/
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb:458896
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:The Nightingale — In Theatres
@@ -331,10 +373,11 @@ URL:https://thenightingale.movie/
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1288438
-DTSTAMP:20261205T141801Z
+DTSTAMP:20261205T161811Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla x Kong: Supernova — In Theatres
+STATUS:CANCELLED
 DESCRIPTION:Movie: Godzilla x Kong: Supernova\nRuntime: Unknown\nDirector: 
  Grant Sputore\nGenre: Science Fiction\, Action\, Adventure\n\nGodzilla and 
  Kong are back\, bigger than ever. When a mysterious cosmic threat crashes o
