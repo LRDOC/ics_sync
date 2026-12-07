@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Movie Release Dates
 BEGIN:VEVENT
 UID:tmdb:1391239
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:The Debut — In Theatres
@@ -20,7 +20,7 @@ URL:https://a24films.com/films/the-debut
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1532610
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Ink — In Theatres
@@ -33,7 +33,7 @@ URL:https://www.netflix.com/title/83035739
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1515392
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Bad Day — In Theatres
@@ -44,7 +44,7 @@ URL:https://www.netflix.com/title/81481306
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1630464
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Clarissa — In Theatres
@@ -60,7 +60,7 @@ URL:https://www.neonrated.com/film/clarissa
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1389765
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Batman: Knightfall Part 2: Knightquest — In Theatres
@@ -75,7 +75,7 @@ URL:https://www.warnerbros.com/movies/batman-knightfall-part-2-knightquest
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1003596
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Avengers: Doomsday — In Theatres
@@ -88,7 +88,7 @@ URL:https://movies.disney.com/avengers-doomsday
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1170608
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Dune: Part Three — In Theatres
@@ -105,7 +105,7 @@ URL:https://www.dunemovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1300926
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:The Angry Birds Movie 3 — In Theatres
@@ -117,7 +117,7 @@ URL:https://www.angrybirds.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1260649
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Jumanji: Open World — In Theatres
@@ -130,7 +130,7 @@ URL:https://jumanji.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1421903
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Werwulf — In Theatres
@@ -141,7 +141,7 @@ URL:https://www.focusfeatures.com/werwulf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1372443
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Mr. Irrelevant — In Theatres
@@ -155,10 +155,11 @@ URL:https://www.mrirrelevant.film
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1600653
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The 12 Dates of Christmas — In Theatres
+STATUS:CANCELLED
 DESCRIPTION:Movie: The 12 Dates of Christmas\nRuntime: 96 min\nDirector: Da
  vid Lipper\nGenre: Comedy\, Romance\n\nChristina Walker\, a successful shop
   owner who has devoted her energy to her career at the expense of her datin
@@ -168,7 +169,7 @@ URL:https://www.themoviedb.org/movie/1600653
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1492198
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Artificial — In Theatres
@@ -183,7 +184,7 @@ URL:https://www.neonrated.com/film/artificial
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1440769
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Beekeeper 2 — In Theatres
@@ -195,7 +196,7 @@ URL:https://www.amazon.com/salp/beekeeper?hhf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:701244
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take — In Theatres
@@ -206,7 +207,7 @@ URL:https://www.netflix.com/title/81289270
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:621304
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Children of Blood and Bone — In Theatres
@@ -219,7 +220,7 @@ URL:https://www.childrenofbloodandbone.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1520592
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:River — In Theatres
@@ -232,8 +233,22 @@ DESCRIPTION:Movie: River\nRuntime: 93 min\nDirector: Joshua Giuliano\nGenre
 URL:https://www.universalpictures.com/movies/river
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1442761
+DTSTAMP:20261207T022421Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Slayground — In Theatres
+DESCRIPTION:Movie: Slayground\nRuntime: 90 min\nDirector: Jeremy Saulnier\n
+ Genre: Action\, Horror\, Thriller\, Crime\nRating: R\n\nScare-actor "Metal 
+ Mike" Graves wakes up in a haunted attraction surrounded by the dead bodies
+  of his co-workers with no memory of how they got there. As a state-wide ma
+ nhunt closes in\, he races to uncover the truth — even if the trail leads s
+ traight back to himself.
+URL:https://a24films.com/films/slayground
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1384758
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point — In Theatres
@@ -246,8 +261,21 @@ DESCRIPTION:Movie: Ice Age: Boiling Point\nRuntime: 103 min\nDirector: John
 URL:https://movies.disney.com/ice-age-boiling-point
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1425859
+DTSTAMP:20261207T022421Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Remain — In Theatres
+DESCRIPTION:Movie: Remain\nRuntime: Unknown\nDirector: M. Night Shyamalan\n
+ Genre: Romance\, Mystery\, Horror\n\nWhen reclusive architect Tate Gordon m
+ oves to small coastal town to complete his latest project\, he encounters a
+ n alluring young woman who pulls him out of his shell\, and into the center
+  of a deadly mystery that hangs over the town.
+URL:https://www.warnerbros.com/movies/remain
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1147572
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew — In Theatres
@@ -259,8 +287,25 @@ DESCRIPTION:Movie: Narnia: The Magician's Nephew\nRuntime: Unknown\nDirecto
 URL:https://narniafilm.com
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1514328
+DTSTAMP:20261207T022421Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Wishful Thinking — In Theatres
+DESCRIPTION:Movie: Wishful Thinking\nRuntime: 105 min\nDirector: Graham Par
+ kes\nGenre: Romance\, Comedy\, Science Fiction\nRating: R\n\nJulia\, an amb
+ itious game designer\, and Charlie\, a struggling musician\, are at a loss 
+ for how to repair their volatile relationship. After attending a couples-th
+ erapy seminar run by mysterious twin healers\, they find that the ups-and-d
+ owns of their relationship have supernatural effects on the world around th
+ em. With earthquakes\, the stock market\, and entire nations at risk\, Char
+ lie and Julia must confront whether their passionate love can survive amids
+ t so much chaos.
+URL:https://www.sonyclassics.com/film/wishfulthinking
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1497464
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto — In Theatres
@@ -275,7 +320,7 @@ URL:https://www.pixar.com/gatto
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1297467
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs — In Theatres
@@ -289,8 +334,21 @@ DESCRIPTION:Movie: The Exorcist: Martyrs\nRuntime: Unknown\nDirector: Mike
 URL:https://www.universalpictures.com/movies/the-exorcist-martyrs
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1487395
+DTSTAMP:20261207T022421Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:The Chosen Crucifixion — In Theatres
+DESCRIPTION:Movie: The Chosen Crucifixion\nRuntime: Unknown\nDirector: Dall
+ as Jenkins\nGenre: Drama\n\nThis was always the plan: by sundown\, Jesus wi
+ ll be dead. Yet He stays resolute\, meeting His loved ones' grief with conv
+ iction and His captors' cruelty with forgiveness. Then\, at the foot of the
+  cross\, friend and foe alike face a moment that will change them forever.
+URL:https://thechosencrucifixion.com
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1401586
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 — In Theatres
@@ -306,7 +364,19 @@ URL:https://www.sonicthehedgehogmovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:458896
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The Nightingale — In Theatres
+DESCRIPTION:Movie: The Nightingale\nRuntime: Unknown\nDirector: Michael Mor
+ ris\nGenre: Drama\n\nTwo sisters are forced to embark on separate courageou
+ s\, dangerous paths in a fight for survival and freedom during World War II
+ .
+URL:https://thenightingale.movie/
+END:VEVENT
+BEGIN:VEVENT
+UID:tmdb:458896
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:The Nightingale — In Theatres
@@ -318,7 +388,7 @@ URL:https://thenightingale.movie/
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1288438
-DTSTAMP:20261207T003947Z
+DTSTAMP:20261207T022421Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla x Kong: Supernova — In Theatres
