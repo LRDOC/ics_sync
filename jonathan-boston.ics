@@ -5,33 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Jonathan Boston Upcoming Events
 BEGIN:VEVENT
-UID:markit:1IAQDomLtI
-DTSTAMP:20261210T212519Z
-DTSTART:20261209T213049Z
-DTEND:20261210T010049Z
-SUMMARY:Harvard AI Demo Day (Harvard Grid x Harvard i-lab)
-LOCATION:150 Western Ave\, Boston\, MA 02134\, USA
-DESCRIPTION:Event Link: https://grid.harvard.edu/event-details/harvard-ai-d
- emo-day\nMarkit Profile: https://markitai.com/u/jonathan\nStart: Dec 9\, 20
- 26\, 4:30 PM\nEnd: Dec 9\, 2026\, 8:00 PM\nLocation: 150 Western Ave\, Bost
- on\, MA 02134\, USA\nEvent Type: External Without Data\nMarkit Event ID: 1I
- AQDomLtI
-URL:https://grid.harvard.edu/event-details/harvard-ai-demo-day
-END:VEVENT
-BEGIN:VEVENT
-UID:markit:CY-VSNXr1
-DTSTAMP:20261210T225045Z
-DTSTART:20261209T230000Z
-DTEND:20261210T010000Z
-SUMMARY:Founder Dinner Series: Gunderson Dettmer
-LOCATION:Boston\, MA\, USA
-DESCRIPTION:Event Link: https://massaicoalition.com/events\nMarkit Profile:
-  https://markitai.com/u/jonathan\nStart: Dec 9\, 2026\, 6:00 PM\nEnd: Dec 9
- \, 2026\, 8:00 PM\nLocation: Boston\, MA\, USA\nEvent Type: External Withou
- t Data\nMarkit Event ID: CY-VSNXr1
-URL:https://massaicoalition.com/events
-END:VEVENT
-BEGIN:VEVENT
 UID:markit:jvbcoZ19y
 DTSTAMP:20261210T225045Z
 DTSTART:20261209T230000Z
@@ -61,7 +34,7 @@ URL:https://luma.com/kdfdwowl
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:AzMvOYL4j
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261210T213000Z
 DTEND:20261210T233000Z
 SUMMARY:The Engine Holiday Party
@@ -74,7 +47,7 @@ URL:https://luma.com/zkrdb154
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:VT3wo1Cxu
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261210T220000Z
 DTEND:20261211T010000Z
 SUMMARY:The 3rd Annual Winter Oasis (BNT x Startup Grind x StartOut x Techs
@@ -88,7 +61,7 @@ URL:https://luma.com/fb7voaju
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:HonR6Kb1F
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261210T230000Z
 DTEND:20261211T010000Z
 SUMMARY:Cross University Student Innovators Mixer (Startup Boston)
@@ -101,7 +74,7 @@ URL:https://luma.com/s9y0y7it
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:2_EzlHrBh
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261211T000000Z
 DTEND:20261211T020000Z
 SUMMARY:Founders Basketball Boston (December)
@@ -114,7 +87,7 @@ URL:https://luma.com/q7upbzwm
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:MhKTE-mQJ
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261211T170000Z
 DTEND:20261211T183000Z
 SUMMARY:Becoming AI-First: Context Engineering\, AI Agents & Custom Skills 
@@ -130,7 +103,7 @@ URL:https://luma.com/gzrgw7b0
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:e5Z6YQrZZ
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20261219T130000Z
 DTEND:20261221T000000Z
 SUMMARY:Christmas Final Hack 2026: The Last Build of the Year
@@ -143,7 +116,7 @@ URL:https://luma.com/6sthx7qx
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:sTbbhs93J
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20270109T150000Z
 DTEND:20270109T220000Z
 SUMMARY:Claude Gov AI Impact Lab (Boston Claude Community)
@@ -156,7 +129,7 @@ URL:https://luma.com/claude-njf8
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:ENFp0uiUxd
-DTSTAMP:20261211T005939Z
+DTSTAMP:20261211T011852Z
 DTSTART:20270120T140000Z
 DTEND:20270121T220000Z
 SUMMARY:Propel Summit 2027
