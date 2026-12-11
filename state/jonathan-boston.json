@@ -3,29 +3,9 @@
     {
       "categories": [],
       "eventType": "External Without Data",
-      "endsAt": "2026-12-10T02:00:00.000Z",
-      "firstSeenAt": "2026-11-30T23:01:04.462Z",
-      "lastSeenAt": "2026-12-10T22:50:45.782Z",
-      "location": "109 High St, Boston, MA 02110, USA",
-      "missingSince": null,
-      "sourceId": "jvbcoZ19y",
-      "sourcePlatform": "markit",
-      "sourceProfileUrl": "https://markitai.com/u/jonathan",
-      "sourceUrl": "https://www.eventbrite.com/e/ai-tech-startup-night-boston-tickets-2004865267986",
-      "startsAt": "2026-12-09T23:00:00.000Z",
-      "status": "CONFIRMED",
-      "summary": "AI Tech & Startup Night Boston (Astra Tech Hub)",
-      "timezone": "America/New_York",
-      "uid": "markit:jvbcoZ19y",
-      "updatedAt": "2026-12-10T22:50:45.782Z",
-      "description": ""
-    },
-    {
-      "categories": [],
-      "eventType": "External Without Data",
       "endsAt": "2026-12-10T23:30:00.000Z",
       "firstSeenAt": "2026-12-07T06:33:36.585Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "180 Massachusetts Ave, Cambridge, MA 02139, USA",
       "missingSince": null,
       "sourceId": "AzMvOYL4j",
@@ -37,7 +17,7 @@
       "summary": "The Engine Holiday Party",
       "timezone": "America/New_York",
       "uid": "markit:AzMvOYL4j",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -45,7 +25,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-11T01:00:00.000Z",
       "firstSeenAt": "2026-11-30T23:01:04.462Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "Cambridge, MA, USA",
       "missingSince": null,
       "sourceId": "VT3wo1Cxu",
@@ -57,7 +37,7 @@
       "summary": "The 3rd Annual Winter Oasis (BNT x Startup Grind x StartOut x Techstars Startup Weekend)",
       "timezone": "America/New_York",
       "uid": "markit:VT3wo1Cxu",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -65,7 +45,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-11T01:00:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "808 Commonwealth Ave, Brookline, MA 02446, USA",
       "missingSince": null,
       "sourceId": "HonR6Kb1F",
@@ -77,7 +57,7 @@
       "summary": "Cross University Student Innovators Mixer (Startup Boston)",
       "timezone": "America/New_York",
       "uid": "markit:HonR6Kb1F",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -85,7 +65,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-11T02:00:00.000Z",
       "firstSeenAt": "2026-11-30T23:01:04.462Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "2_EzlHrBh",
@@ -97,7 +77,7 @@
       "summary": "Founders Basketball Boston (December)",
       "timezone": "America/New_York",
       "uid": "markit:2_EzlHrBh",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -105,7 +85,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-11T18:30:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "Wheatley Hall, 100 William T Morrissey Blvd, Boston, MA 02125, USA",
       "missingSince": null,
       "sourceId": "MhKTE-mQJ",
@@ -117,7 +97,7 @@
       "summary": "Becoming AI-First: Context Engineering, AI Agents & Custom Skills (Applied AI in Practice)",
       "timezone": "America/New_York",
       "uid": "markit:MhKTE-mQJ",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -125,7 +105,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-21T00:00:00.000Z",
       "firstSeenAt": "2026-12-07T00:53:50.515Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "500 Boylston St, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "e5Z6YQrZZ",
@@ -137,7 +117,7 @@
       "summary": "Christmas Final Hack 2026: The Last Build of the Year",
       "timezone": "America/New_York",
       "uid": "markit:e5Z6YQrZZ",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -145,7 +125,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-09T22:00:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "1 Memorial Dr, Cambridge, MA 02142, USA",
       "missingSince": null,
       "sourceId": "sTbbhs93J",
@@ -157,7 +137,7 @@
       "summary": "Claude Gov AI Impact Lab (Boston Claude Community)",
       "timezone": "America/New_York",
       "uid": "markit:sTbbhs93J",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     },
     {
@@ -165,7 +145,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-21T22:00:00.000Z",
       "firstSeenAt": "2026-08-31T23:25:46.897Z",
-      "lastSeenAt": "2026-12-11T01:53:40.642Z",
+      "lastSeenAt": "2026-12-11T02:01:17.154Z",
       "location": "Commonwealth Ave, Boston, MA 02215, USA",
       "missingSince": null,
       "sourceId": "ENFp0uiUxd",
@@ -177,12 +157,12 @@
       "summary": "Propel Summit 2027",
       "timezone": "America/New_York",
       "uid": "markit:ENFp0uiUxd",
-      "updatedAt": "2026-12-11T01:53:40.642Z",
+      "updatedAt": "2026-12-11T02:01:17.154Z",
       "description": ""
     }
   ],
   "feedName": "jonathan-boston",
-  "generatedAt": "2026-12-11T01:53:40.642Z",
+  "generatedAt": "2026-12-11T02:01:17.154Z",
   "profile": {
     "fullName": "Jonathan Chang",
     "profileUrl": "https://markitai.com/u/jonathan",
