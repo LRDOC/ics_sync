@@ -5,7 +5,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-11T18:30:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-12T13:15:53.441Z",
+      "lastSeenAt": "2026-12-12T13:24:47.202Z",
       "location": "Wheatley Hall, 100 William T Morrissey Blvd, Boston, MA 02125, USA",
       "missingSince": null,
       "sourceId": "MhKTE-mQJ",
@@ -17,7 +17,7 @@
       "summary": "Becoming AI-First: Context Engineering, AI Agents & Custom Skills (Applied AI in Practice)",
       "timezone": "America/New_York",
       "uid": "markit:MhKTE-mQJ",
-      "updatedAt": "2026-12-12T13:15:53.441Z",
+      "updatedAt": "2026-12-12T13:24:47.202Z",
       "description": ""
     },
     {
@@ -25,7 +25,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-21T00:00:00.000Z",
       "firstSeenAt": "2026-12-07T00:53:50.515Z",
-      "lastSeenAt": "2026-12-12T13:15:53.441Z",
+      "lastSeenAt": "2026-12-12T13:24:47.202Z",
       "location": "500 Boylston St, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "e5Z6YQrZZ",
@@ -37,7 +37,7 @@
       "summary": "Christmas Final Hack 2026: The Last Build of the Year",
       "timezone": "America/New_York",
       "uid": "markit:e5Z6YQrZZ",
-      "updatedAt": "2026-12-12T13:15:53.441Z",
+      "updatedAt": "2026-12-12T13:24:47.202Z",
       "description": ""
     },
     {
@@ -45,7 +45,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-09T22:00:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-12T13:15:53.441Z",
+      "lastSeenAt": "2026-12-12T13:24:47.202Z",
       "location": "1 Memorial Dr, Cambridge, MA 02142, USA",
       "missingSince": null,
       "sourceId": "sTbbhs93J",
@@ -57,7 +57,7 @@
       "summary": "Claude Gov AI Impact Lab (Boston Claude Community)",
       "timezone": "America/New_York",
       "uid": "markit:sTbbhs93J",
-      "updatedAt": "2026-12-12T13:15:53.441Z",
+      "updatedAt": "2026-12-12T13:24:47.202Z",
       "description": ""
     },
     {
@@ -65,7 +65,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-21T22:00:00.000Z",
       "firstSeenAt": "2026-08-31T23:25:46.897Z",
-      "lastSeenAt": "2026-12-12T13:15:53.441Z",
+      "lastSeenAt": "2026-12-12T13:24:47.202Z",
       "location": "Commonwealth Ave, Boston, MA 02215, USA",
       "missingSince": null,
       "sourceId": "ENFp0uiUxd",
@@ -77,12 +77,12 @@
       "summary": "Propel Summit 2027",
       "timezone": "America/New_York",
       "uid": "markit:ENFp0uiUxd",
-      "updatedAt": "2026-12-12T13:15:53.441Z",
+      "updatedAt": "2026-12-12T13:24:47.202Z",
       "description": ""
     }
   ],
   "feedName": "jonathan-boston",
-  "generatedAt": "2026-12-12T13:15:53.441Z",
+  "generatedAt": "2026-12-12T13:24:47.202Z",
   "profile": {
     "fullName": "Jonathan Chang",
     "profileUrl": "https://markitai.com/u/jonathan",
