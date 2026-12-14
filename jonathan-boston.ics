@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Jonathan Boston Upcoming Events
 BEGIN:VEVENT
 UID:markit:VbXbXbSJq
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261214T220000Z
 DTEND:20261215T003000Z
 SUMMARY:Do Well\, Do Good\, Do Both: Roy Swan (Ford Foundation) x Zeynep To
@@ -20,7 +20,7 @@ URL:https://luma.com/5irozmdt
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:1_WXeDXEy
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261214T230000Z
 DTEND:20261215T020000Z
 SUMMARY:System 1\, Drink 2: Robotics Mixer (Eka Robotics x F-Prime x E14 Fu
@@ -34,7 +34,7 @@ URL:https://luma.com/eppwdaq2
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:gZxlKRQQb
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261214T233000Z
 DTEND:20261215T010000Z
 SUMMARY:DAM Demo Day F'26 (Babson DAM Fellows)
@@ -47,7 +47,7 @@ URL:https://luma.com/uovp8ekv
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:GhZErUYpL
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261215T140000Z
 DTEND:20261215T180000Z
 SUMMARY:BUILD617 Café: Day Zero (Free Coffee + Cowork)
@@ -60,7 +60,7 @@ URL:https://luma.com/tnwn7o06
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:t8FIWMgsO
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261215T143000Z
 DTEND:20261215T163000Z
 SUMMARY:Founder Ops Coffee: Going into 2027 (CultureKrew x Not Dorks x Vela
@@ -74,7 +74,7 @@ URL:https://luma.com/h247z50b
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:VAi5fVFXZ
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261215T210000Z
 DTEND:20261215T223000Z
 SUMMARY:Physical AI Working Group: Maintaining Trust in the Age of Physical
@@ -88,7 +88,7 @@ URL:https://luma.com/bwdpgwpj
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:nia95w5d3
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261215T220000Z
 DTEND:20261216T000000Z
 SUMMARY:Boston DAO Holiday Meetup
@@ -100,8 +100,76 @@ DESCRIPTION:Event Link: https://luma.com/lzuyco7i\nMarkit Profile: https://
 URL:https://luma.com/lzuyco7i
 END:VEVENT
 BEGIN:VEVENT
+UID:markit:NaKLQE0Zb
+DTSTAMP:20261214T012429Z
+DTSTART:20261215T223000Z
+DTEND:20261216T010000Z
+SUMMARY:MA AI Hub Community Night (Foley Hoag)
+LOCATION:Boston\, MA\, USA
+DESCRIPTION:Event Link: https://luma.com/kodmj3by\nMarkit Profile: https://
+ markitai.com/u/jonathan\nStart: Dec 15\, 2026\, 5:30 PM\nEnd: Dec 15\, 2026
+ \, 8:00 PM\nLocation: Boston\, MA\, USA\nEvent Type: External Without Data\
+ nMarkit Event ID: NaKLQE0Zb
+URL:https://luma.com/kodmj3by
+END:VEVENT
+BEGIN:VEVENT
+UID:markit:YRNRxPYVE
+DTSTAMP:20261214T012429Z
+DTSTART:20261215T223000Z
+DTEND:20261216T003000Z
+SUMMARY:Whiskey\, Wine & Whiteboards: CTOs Answer Your Questions (Venture L
+ ane)
+LOCATION:Boston\, MA\, USA
+DESCRIPTION:Event Link: https://luma.com/v62dnuah\nMarkit Profile: https://
+ markitai.com/u/jonathan\nStart: Dec 15\, 2026\, 5:30 PM\nEnd: Dec 15\, 2026
+ \, 7:30 PM\nLocation: Boston\, MA\, USA\nEvent Type: External Without Data\
+ nMarkit Event ID: YRNRxPYVE
+URL:https://luma.com/v62dnuah
+END:VEVENT
+BEGIN:VEVENT
+UID:markit:ZfWQr015r
+DTSTAMP:20261214T012429Z
+DTSTART:20261215T223000Z
+DTEND:20261216T013000Z
+SUMMARY:Boston Alt Cloud Meetup: Holiday Edition (Datum & Friends)
+LOCATION:Boston\, MA\, USA
+DESCRIPTION:Event Link: https://luma.com/datum-ptxd\nMarkit Profile: https:
+ //markitai.com/u/jonathan\nStart: Dec 15\, 2026\, 5:30 PM\nEnd: Dec 15\, 20
+ 26\, 8:30 PM\nLocation: Boston\, MA\, USA\nEvent Type: External Without Dat
+ a\nMarkit Event ID: ZfWQr015r
+URL:https://luma.com/datum-ptxd
+END:VEVENT
+BEGIN:VEVENT
+UID:markit:c1ZJlrCDQ
+DTSTAMP:20261214T012429Z
+DTSTART:20261215T223000Z
+DTEND:20261215T233000Z
+SUMMARY:TechWalk Boston: Walk & Network (December)
+LOCATION:Christopher Columbus Waterfront Park\, 100 Atlantic Ave\, Boston\,
+  MA 02110\, USA
+DESCRIPTION:Event Link: https://luma.com/techwalk-rsfz\nMarkit Profile: htt
+ ps://markitai.com/u/jonathan\nStart: Dec 15\, 2026\, 5:30 PM\nEnd: Dec 15\,
+  2026\, 6:30 PM\nLocation: Christopher Columbus Waterfront Park\, 100 Atlan
+ tic Ave\, Boston\, MA 02110\, USA\nEvent Type: External Without Data\nMarki
+ t Event ID: c1ZJlrCDQ
+URL:https://luma.com/techwalk-rsfz
+END:VEVENT
+BEGIN:VEVENT
+UID:markit:Ivw1cK0vq
+DTSTAMP:20261214T012429Z
+DTSTART:20261215T230000Z
+DTEND:20261216T070000Z
+SUMMARY:Boston Cybersecurity Holiday Party
+LOCATION:135 Market St\, Brighton\, MA 02135\, USA
+DESCRIPTION:Event Link: https://luma.com/ci6m3xk6\nMarkit Profile: https://
+ markitai.com/u/jonathan\nStart: Dec 15\, 2026\, 6:00 PM\nEnd: Dec 16\, 2026
+ \, 2:00 AM\nLocation: 135 Market St\, Brighton\, MA 02135\, USA\nEvent Type
+ : External Without Data\nMarkit Event ID: Ivw1cK0vq
+URL:https://luma.com/ci6m3xk6
+END:VEVENT
+BEGIN:VEVENT
 UID:markit:e5Z6YQrZZ
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20261219T130000Z
 DTEND:20261221T000000Z
 SUMMARY:Christmas Final Hack 2026: The Last Build of the Year
@@ -114,7 +182,7 @@ URL:https://luma.com/6sthx7qx
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:sTbbhs93J
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20270109T150000Z
 DTEND:20270109T220000Z
 SUMMARY:Claude Gov AI Impact Lab (Boston Claude Community)
@@ -127,7 +195,7 @@ URL:https://luma.com/claude-njf8
 END:VEVENT
 BEGIN:VEVENT
 UID:markit:ENFp0uiUxd
-DTSTAMP:20261214T010602Z
+DTSTAMP:20261214T012429Z
 DTSTART:20270120T140000Z
 DTEND:20270121T220000Z
 SUMMARY:Propel Summit 2027
