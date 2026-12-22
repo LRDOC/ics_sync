@@ -5,7 +5,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-21T23:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:49:38.839Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "xq3-U_kEy",
@@ -17,7 +17,7 @@
       "summary": "Learn VC by Doing VC (Venture University x TopContenders)",
       "timezone": "America/New_York",
       "uid": "markit:xq3-U_kEy",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -25,7 +25,7 @@
       "eventType": "External Without Data",
       "endsAt": "2026-12-23T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:49:38.839Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "240 Tremont St, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "3zMc4at5i",
@@ -37,7 +37,7 @@
       "summary": "Startup Pitch Night: 5 Founders on Stage (Ascent Valley)",
       "timezone": "America/New_York",
       "uid": "markit:3zMc4at5i",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -45,7 +45,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-07T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:49:38.839Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "553 E 2nd St, Boston, MA 02127, USA",
       "missingSince": null,
       "sourceId": "qUiePDqbP",
@@ -57,7 +57,7 @@
       "summary": "Startup Pitch & Networking (Startup Valley)",
       "timezone": "America/New_York",
       "uid": "markit:qUiePDqbP",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -65,7 +65,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-09T22:00:00.000Z",
       "firstSeenAt": "2026-11-30T22:50:55.487Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1 Memorial Dr, Cambridge, MA 02142, USA",
       "missingSince": null,
       "sourceId": "sTbbhs93J",
@@ -77,7 +77,7 @@
       "summary": "Claude Gov AI Impact Lab (Boston Claude Community)",
       "timezone": "America/New_York",
       "uid": "markit:sTbbhs93J",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -85,7 +85,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-13T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:49:38.839Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "240 Tremont St, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "uRuZDVco5",
@@ -97,7 +97,7 @@
       "summary": "Startup Pitch Night: 5 Founders on Stage (Ascent Valley)",
       "timezone": "America/New_York",
       "uid": "markit:uRuZDVco5",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -105,7 +105,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-14T02:30:00.000Z",
       "firstSeenAt": "2026-12-14T01:49:38.839Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "101 Arch St, Boston, MA 02110, USA",
       "missingSince": null,
       "sourceId": "ihoZriZ2H",
@@ -117,7 +117,7 @@
       "summary": "Pitch Lift: 2026 100K Finals",
       "timezone": "America/New_York",
       "uid": "markit:ihoZriZ2H",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -125,7 +125,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-14T23:30:00.000Z",
       "firstSeenAt": "2026-12-14T01:55:34.215Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "hnX8NbdRh",
@@ -137,7 +137,7 @@
       "summary": "Health Equity Insider Gathering (MassChallenge)",
       "timezone": "America/New_York",
       "uid": "markit:hnX8NbdRh",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -145,7 +145,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-15T00:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:55:34.215Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "Atn3Wv1zR",
@@ -157,7 +157,7 @@
       "summary": "BOS VC Reverse Pitch (Founders & Funders)",
       "timezone": "America/New_York",
       "uid": "markit:Atn3Wv1zR",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -165,7 +165,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-15T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:55:34.215Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "100 Legends Way, Boston, MA 02114, USA",
       "missingSince": null,
       "sourceId": "kJrBI4BLr",
@@ -177,7 +177,7 @@
       "summary": "Bruins Suite Night (Vega x Horizon3)",
       "timezone": "America/New_York",
       "uid": "markit:kJrBI4BLr",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -185,7 +185,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-15T19:00:00.000Z",
       "firstSeenAt": "2026-12-14T01:55:34.215Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "223 Columbus Ave, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "Kn5MglZ8E",
@@ -197,7 +197,7 @@
       "summary": "The CMO Brunch: 2026 Edition",
       "timezone": "America/New_York",
       "uid": "markit:Kn5MglZ8E",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -205,7 +205,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-21T22:00:00.000Z",
       "firstSeenAt": "2026-08-31T23:25:46.897Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Commonwealth Ave, Boston, MA 02215, USA",
       "missingSince": null,
       "sourceId": "ENFp0uiUxd",
@@ -217,7 +217,7 @@
       "summary": "Propel Summit 2027",
       "timezone": "America/New_York",
       "uid": "markit:ENFp0uiUxd",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -225,7 +225,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-21T00:30:00.000Z",
       "firstSeenAt": "2026-12-14T01:55:34.215Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Cambridge, MA, USA",
       "missingSince": null,
       "sourceId": "TgqjZe-m8",
@@ -237,7 +237,7 @@
       "summary": "The Next Wave of AI Innovation: From the LP Perspective",
       "timezone": "America/New_York",
       "uid": "markit:TgqjZe-m8",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -245,7 +245,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-21T22:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:03:41.156Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Cambridge, MA, USA",
       "missingSince": null,
       "sourceId": "fSSjltY-4",
@@ -257,7 +257,7 @@
       "summary": "Whiteboard (The Engine)",
       "timezone": "America/New_York",
       "uid": "markit:fSSjltY-4",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -265,7 +265,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-27T02:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:03:41.156Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Waltham, MA, USA",
       "missingSince": null,
       "sourceId": "39--kKh4P",
@@ -277,7 +277,7 @@
       "summary": "CTO Craft Mixer: Boston",
       "timezone": "America/New_York",
       "uid": "markit:39--kKh4P",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -285,7 +285,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-27T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:03:41.156Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "240 Tremont St, Boston, MA 02116, USA",
       "missingSince": null,
       "sourceId": "e-p_1m8Sw",
@@ -297,7 +297,7 @@
       "summary": "Startup Pitch Night: 5 Founders on Stage (Ascent Valley)",
       "timezone": "America/New_York",
       "uid": "markit:e-p_1m8Sw",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -305,7 +305,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-27T16:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:03:41.156Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "53 State St, Boston, MA 02109, USA",
       "missingSince": null,
       "sourceId": "aLdxNMcXJ",
@@ -317,7 +317,7 @@
       "summary": "Preparing to Raise: Cap Table Priorities to Know",
       "timezone": "America/New_York",
       "uid": "markit:aLdxNMcXJ",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -325,7 +325,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-27T22:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:24:37.429Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "100 Cambridgeside Pl, Cambridge, MA 02141, USA",
       "missingSince": null,
       "sourceId": "68lSRvYx8",
@@ -337,7 +337,7 @@
       "summary": "Grok Build Boston (SpaceXSI)",
       "timezone": "America/New_York",
       "uid": "markit:68lSRvYx8",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -345,7 +345,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-28T00:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:24:37.429Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1 Broadway, Cambridge, MA 02142, USA",
       "missingSince": null,
       "sourceId": "QImF3fCOh",
@@ -357,7 +357,7 @@
       "summary": "Breakthrough Biotech Builders with Katrine Bosley (TINS Boston)",
       "timezone": "America/New_York",
       "uid": "markit:QImF3fCOh",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -365,7 +365,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-01-27T23:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:24:37.429Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "uMlM4xZON",
@@ -377,7 +377,7 @@
       "summary": "On the Shelf: A Conversation with MadeGood Co-Founder Nima Fotovat",
       "timezone": "America/New_York",
       "uid": "markit:uMlM4xZON",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -385,7 +385,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-03T01:30:00.000Z",
       "firstSeenAt": "2026-12-14T02:37:10.646Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Cambridge, MA, USA",
       "missingSince": null,
       "sourceId": "gCzzESKUG",
@@ -397,7 +397,7 @@
       "summary": "Building AI Agents That Never Sleep (The AI Runtime Boston)",
       "timezone": "America/New_York",
       "uid": "markit:gCzzESKUG",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -405,7 +405,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-04T21:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:37:10.646Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "55 Pier 4 Blvd., Boston, MA 02210, USA",
       "missingSince": null,
       "sourceId": "SWV0tPx3m",
@@ -417,7 +417,7 @@
       "summary": "Boston AWS Quick User Group",
       "timezone": "America/New_York",
       "uid": "markit:SWV0tPx3m",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -425,7 +425,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-11T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:47:57.198Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1280 Cambridge St, Cambridge, MA 02139, USA",
       "missingSince": null,
       "sourceId": "BXuFuH9T6",
@@ -437,7 +437,7 @@
       "summary": "Startup Pitch & Networking (Startup Valley)",
       "timezone": "America/New_York",
       "uid": "markit:BXuFuH9T6",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -445,7 +445,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-18T01:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:47:57.198Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1 Memorial Dr, Cambridge, MA 02142, USA",
       "missingSince": null,
       "sourceId": "8i8016wAi",
@@ -457,7 +457,7 @@
       "summary": "AI+X Founders x Researchers @ Microsoft",
       "timezone": "America/New_York",
       "uid": "markit:8i8016wAi",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -465,7 +465,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-18T23:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:54:48.643Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Boston, MA, USA",
       "missingSince": null,
       "sourceId": "I4Pf3IQNH",
@@ -477,7 +477,7 @@
       "summary": "On the Shelf: A Conversation with Loonen Founder & CEO Clara Sieg",
       "timezone": "America/New_York",
       "uid": "markit:I4Pf3IQNH",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -485,7 +485,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-02-19T05:00:00.000Z",
       "firstSeenAt": "2026-12-14T02:54:48.643Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "Cambridge, MA, USA",
       "missingSince": null,
       "sourceId": "AfWBLp3ke",
@@ -497,7 +497,7 @@
       "summary": "Fides Entrepreneurship Dinner at Harvard with Brian Schardt",
       "timezone": "America/New_York",
       "uid": "markit:AfWBLp3ke",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -505,7 +505,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-03-06T02:00:00.000Z",
       "firstSeenAt": "2026-12-14T03:01:40.039Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "2 Soden St, Cambridge, MA 02139, USA",
       "missingSince": null,
       "sourceId": "W1PIl1M2a",
@@ -517,7 +517,7 @@
       "summary": "AI·DAO University Tour @ Boston (Finch.AI)",
       "timezone": "America/New_York",
       "uid": "markit:W1PIl1M2a",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -525,7 +525,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-03-11T03:00:00.000Z",
       "firstSeenAt": "2026-12-14T03:01:40.039Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1280 Cambridge St, Cambridge, MA 02139, USA",
       "missingSince": null,
       "sourceId": "6i9nD4JRJ",
@@ -537,7 +537,7 @@
       "summary": "Startup Pitch & Networking (Startup Valley)",
       "timezone": "America/New_York",
       "uid": "markit:6i9nD4JRJ",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -545,7 +545,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-03-26T01:00:00.000Z",
       "firstSeenAt": "2026-12-14T03:01:40.039Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "1 Constitution Wharf, Boston, MA 02129, USA",
       "missingSince": null,
       "sourceId": "1-0K3SWaL",
@@ -557,7 +557,7 @@
       "summary": "archi+tech Social Night Boston",
       "timezone": "America/New_York",
       "uid": "markit:1-0K3SWaL",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     },
     {
@@ -565,7 +565,7 @@
       "eventType": "External Without Data",
       "endsAt": "2027-05-01T20:00:00.000Z",
       "firstSeenAt": "2026-12-14T03:23:39.674Z",
-      "lastSeenAt": "2026-12-22T03:40:45.774Z",
+      "lastSeenAt": "2026-12-22T03:50:53.909Z",
       "location": "550 Harrison Ave, Boston, MA 02118, USA",
       "missingSince": null,
       "sourceId": "Jufh80aM0",
@@ -577,12 +577,12 @@
       "summary": "RoboBoston: 9th Annual Robot Block Party (MassRobotics)",
       "timezone": "America/New_York",
       "uid": "markit:Jufh80aM0",
-      "updatedAt": "2026-12-22T03:40:45.774Z",
+      "updatedAt": "2026-12-22T03:50:53.909Z",
       "description": ""
     }
   ],
   "feedName": "jonathan-boston",
-  "generatedAt": "2026-12-22T03:40:45.774Z",
+  "generatedAt": "2026-12-22T03:50:53.909Z",
   "profile": {
     "fullName": "Jonathan Chang",
     "profileUrl": "https://markitai.com/u/jonathan",
