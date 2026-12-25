@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Movie Release Dates
 BEGIN:VEVENT
 UID:tmdb:1372443
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Mr. Irrelevant — In Theatres
@@ -20,7 +20,7 @@ URL:https://www.mrirrelevant.film
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1634124
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:Nutmeg & Mistletoe — In Theatres
@@ -32,24 +32,8 @@ DESCRIPTION:Movie: Nutmeg & Mistletoe\nRuntime: Unknown\nDirector: Peter He
 URL:https://www.themoviedb.org/movie/1634124
 END:VEVENT
 BEGIN:VEVENT
-UID:tmdb:1421903
-DTSTAMP:20261225T003500Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-SUMMARY:Werwulf — In Theatres
-STATUS:CANCELLED
-DESCRIPTION:Movie: Werwulf\nRuntime: 121 min\nDirector: Robert Eggers\nGenr
- e: Horror\nRating: R\n\nIn medieval England\, a mute peasant leads a quiet 
- life raising a family on their farm\, but he's cursed to transform into a m
- urderous werewolf with each full moon. When a hunting party\, charged by th
- e king to cull the land of wolves\, arrives and forces the man to join them
- \, he struggles to conceal his transformations\, all the while fighting to 
- save his soul and his family's fate from the evil that lurks within.
-URL:https://www.focusfeatures.com/werwulf
-END:VEVENT
-BEGIN:VEVENT
 UID:tmdb:1600653
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The 12 Dates of Christmas — In Theatres
@@ -62,7 +46,7 @@ URL:https://www.themoviedb.org/movie/1600653
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1492198
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Artificial — In Theatres
@@ -77,7 +61,7 @@ URL:https://www.neonrated.com/film/artificial
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1440769
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Beekeeper 2 — In Theatres
@@ -89,7 +73,7 @@ URL:https://www.amazon.com/salp/beekeeper?hhf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:621304
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Children of Blood and Bone — In Theatres
@@ -102,7 +86,7 @@ URL:https://www.childrenofbloodandbone.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1520592
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:River — In Theatres
@@ -116,7 +100,7 @@ URL:https://www.universalpictures.com/movies/river
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:701244
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take — In Theatres
@@ -127,7 +111,7 @@ URL:https://www.netflix.com/title/81289270
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1523135
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:The Chaperones — In Theatres
@@ -137,8 +121,22 @@ DESCRIPTION:Movie: The Chaperones\nRuntime: 112 min\nDirector: India Donald
 URL:https://a24films.com/films/the-chaperones
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1442761
+DTSTAMP:20261225T022139Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Slayground — In Theatres
+DESCRIPTION:Movie: Slayground\nRuntime: 130 min\nDirector: Jeremy Saulnier\
+ nGenre: Action\, Crime\, Thriller\nRating: R\n\nScare-actor "Metal Mike" Gr
+ aves wakes up in a haunted attraction surrounded by the dead bodies of his 
+ co-workers with no memory of how they got there. As a state-wide manhunt cl
+ oses in\, he races to uncover the truth — even if the trail leads straight 
+ back to himself.
+URL:https://a24films.com/films/slayground
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1384758
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point — In Theatres
@@ -152,7 +150,7 @@ URL:https://movies.disney.com/ice-age-boiling-point
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1425859
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain — In Theatres
@@ -165,7 +163,7 @@ URL:https://www.warnerbros.com/movies/remain
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1147572
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew — In Theatres
@@ -178,7 +176,7 @@ URL:https://narniafilm.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1517333
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-POP: The Debut — In Theatres
@@ -192,7 +190,7 @@ URL:https://www.paramount.com/movies/k-pop-the-debut
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1497464
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto — In Theatres
@@ -207,7 +205,7 @@ URL:https://www.pixar.com/gatto
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1297467
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs — In Theatres
@@ -222,7 +220,7 @@ URL:https://www.universalpictures.com/movies/the-exorcist-martyrs
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1401586
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 — In Theatres
@@ -238,7 +236,7 @@ URL:https://www.sonicthehedgehogmovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1288438
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla x Kong: Supernova — In Theatres
@@ -254,7 +252,7 @@ URL:https://www.godzillaxkongmovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1573054
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Play House — In Theatres
@@ -266,7 +264,7 @@ URL:http://www.focusfeatures.com/play-house
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1718699
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone — In Theatres
@@ -280,7 +278,7 @@ URL:https://www.notalonemovie.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1306322
-DTSTAMP:20261225T003500Z
+DTSTAMP:20261225T022139Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Spaceballs: The New One — In Theatres
