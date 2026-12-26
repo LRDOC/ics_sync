@@ -20,7 +20,7 @@ URL:https://www.mrirrelevant.film
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1600653
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:The 12 Dates of Christmas — In Theatres
@@ -33,7 +33,7 @@ URL:https://www.themoviedb.org/movie/1600653
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1440769
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Beekeeper 2 — In Theatres
@@ -45,7 +45,7 @@ URL:https://www.amazon.com/salp/beekeeper?hhf
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:621304
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Children of Blood and Bone — In Theatres
@@ -58,7 +58,7 @@ URL:https://www.childrenofbloodandbone.movie
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1520592
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:River — In Theatres
@@ -72,7 +72,7 @@ URL:https://www.universalpictures.com/movies/river
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:701244
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:The Take — In Theatres
@@ -82,8 +82,21 @@ DESCRIPTION:Movie: The Take\nRuntime: 105 min\nDirector: Fernando Meirelles
 URL:https://www.netflix.com/title/81289270
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1124006
+DTSTAMP:20261226T081918Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Lords of War — In Theatres
+DESCRIPTION:Movie: Lords of War\nRuntime: 106 min\nDirector: Andrew Niccol\
+ nGenre: Crime\, Thriller\, Drama\nRating: R\n\nYuri Orlov\, the world's mos
+ t famous arms dealer\, discovers that he has a son\, Anton who is trying to
+  outdo his father by raising an army of mercenaries to fight in America's M
+ iddle Eastern conflicts\, triggering a father-son rivalry.
+URL:https://www.themoviedb.org/movie/1124006
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1477319
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Our Fault: London — In Theatres
@@ -97,7 +110,7 @@ URL:https://www.themoviedb.org/movie/1477319
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1523135
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:The Chaperones — In Theatres
@@ -108,7 +121,7 @@ URL:https://a24films.com/films/the-chaperones
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1442761
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Slayground — In Theatres
@@ -122,7 +135,7 @@ URL:https://a24films.com/films/slayground
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1384758
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Ice Age: Boiling Point — In Theatres
@@ -136,7 +149,7 @@ URL:https://movies.disney.com/ice-age-boiling-point
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1425859
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:Remain — In Theatres
@@ -149,7 +162,7 @@ URL:https://www.warnerbros.com/movies/remain
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1466228
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:The Comeback King — In Theatres
@@ -162,7 +175,7 @@ URL:https://www.universalpictures.com/movies/the-comeback-king
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1147572
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:Narnia: The Magician's Nephew — In Theatres
@@ -174,8 +187,23 @@ DESCRIPTION:Movie: Narnia: The Magician's Nephew\nRuntime: Unknown\nDirecto
 URL:https://narniafilm.com
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:1480503
+DTSTAMP:20261226T081918Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:CoComelon: The Movie — In Theatres
+DESCRIPTION:Movie: CoComelon: The Movie\nRuntime: Unknown\nDirector: Kathle
+ en Good\nGenre: Animation\, Family\, Adventure\, Fantasy\, Comedy\nRating: 
+ G\n\nJJ embarks on the biggest adventure of his life: Kindergarten. But whe
+ n\, on his first day at school\, JJ discovers that his beloved stuffed bear
+  Boba has gone missing\, JJ and his friends Cody\, CeCe and Nina will begin
+  a quest that will transport them into a magical land ruled by Princess Har
+ mony\, who has created a world with one rule: No singing.
+URL:https://www.themoviedb.org/movie/1480503
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1517333
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:K-POP: The Debut — In Theatres
@@ -189,7 +217,7 @@ URL:https://www.paramount.com/movies/k-pop-the-debut
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1497464
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Gatto — In Theatres
@@ -204,7 +232,7 @@ URL:https://www.pixar.com/gatto
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1297467
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:The Exorcist: Martyrs — In Theatres
@@ -219,7 +247,7 @@ URL:https://www.universalpictures.com/movies/the-exorcist-martyrs
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1401586
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Sonic the Hedgehog 4 — In Theatres
@@ -234,8 +262,20 @@ DESCRIPTION:Movie: Sonic the Hedgehog 4\nRuntime: Unknown\nDirector: Jeff F
 URL:https://www.sonicthehedgehogmovie.com
 END:VEVENT
 BEGIN:VEVENT
+UID:tmdb:458896
+DTSTAMP:20261226T081918Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:The Nightingale — In Theatres
+DESCRIPTION:Movie: The Nightingale\nRuntime: Unknown\nDirector: Michael Mor
+ ris\nGenre: Drama\n\nTwo sisters are forced to embark on separate courageou
+ s\, dangerous paths in a fight for survival and freedom during World War II
+ .
+URL:https://thenightingale.movie/
+END:VEVENT
+BEGIN:VEVENT
 UID:tmdb:1288438
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Godzilla x Kong: Supernova — In Theatres
@@ -251,7 +291,7 @@ URL:https://www.godzillaxkongmovie.com
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1718699
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Not Alone — In Theatres
@@ -265,7 +305,7 @@ URL:https://www.notalonemovie.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:tmdb:1306322
-DTSTAMP:20261226T062333Z
+DTSTAMP:20261226T081918Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Spaceballs: The New One — In Theatres
