@@ -13,7 +13,7 @@
       "endsAt": "2027-01-01T00:00:00.000Z",
       "firstSeenAt": "2026-12-07T22:18:10.843Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1600653",
       "sourcePlatform": "tmdb",
@@ -23,7 +23,7 @@
       "summary": "The 12 Dates of Christmas — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1600653",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -39,7 +39,7 @@
       "endsAt": "2027-01-02T00:00:00.000Z",
       "firstSeenAt": "2026-12-28T04:21:45.847Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1380163",
       "sourcePlatform": "tmdb",
@@ -49,7 +49,7 @@
       "summary": "Pendulum — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1380163",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -65,7 +65,7 @@
       "endsAt": "2027-01-16T00:00:00.000Z",
       "firstSeenAt": "2026-10-15T08:33:57.700Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1440769",
       "sourcePlatform": "tmdb",
@@ -75,7 +75,7 @@
       "summary": "The Beekeeper 2 — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1440769",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -91,7 +91,7 @@
       "endsAt": "2027-01-16T00:00:00.000Z",
       "firstSeenAt": "2026-12-05T22:17:47.848Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "621304",
       "sourcePlatform": "tmdb",
@@ -101,7 +101,7 @@
       "summary": "Children of Blood and Bone — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:621304",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -117,7 +117,7 @@
       "endsAt": "2027-01-16T00:00:00.000Z",
       "firstSeenAt": "2026-12-24T18:19:36.971Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1520592",
       "sourcePlatform": "tmdb",
@@ -127,7 +127,7 @@
       "summary": "River — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1520592",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -143,7 +143,7 @@
       "endsAt": "2027-01-16T00:00:00.000Z",
       "firstSeenAt": "2026-12-22T04:19:11.578Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "701244",
       "sourcePlatform": "tmdb",
@@ -153,7 +153,7 @@
       "summary": "The Take — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:701244",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -169,7 +169,7 @@
       "endsAt": "2027-01-23T00:00:00.000Z",
       "firstSeenAt": "2026-12-28T18:20:06.206Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1124006",
       "sourcePlatform": "tmdb",
@@ -179,7 +179,7 @@
       "summary": "Lords of War — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1124006",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -194,7 +194,7 @@
       "endsAt": "2027-01-23T00:00:00.000Z",
       "firstSeenAt": "2026-12-28T06:33:51.456Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1477319",
       "sourcePlatform": "tmdb",
@@ -204,7 +204,7 @@
       "summary": "Our Fault: London — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1477319",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -219,7 +219,7 @@
       "endsAt": "2027-01-23T00:00:00.000Z",
       "firstSeenAt": "2026-12-29T02:32:56.752Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1439881",
       "sourcePlatform": "tmdb",
@@ -229,7 +229,7 @@
       "summary": "Imposters — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1439881",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -245,7 +245,7 @@
       "endsAt": "2027-01-30T00:00:00.000Z",
       "firstSeenAt": "2026-12-25T02:21:39.879Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1442761",
       "sourcePlatform": "tmdb",
@@ -255,7 +255,7 @@
       "summary": "Slayground — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1442761",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -271,7 +271,7 @@
       "endsAt": "2027-02-06T00:00:00.000Z",
       "firstSeenAt": "2026-12-13T10:20:02.836Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1384758",
       "sourcePlatform": "tmdb",
@@ -281,7 +281,7 @@
       "summary": "Ice Age: Boiling Point — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1384758",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -297,7 +297,7 @@
       "endsAt": "2027-02-06T00:00:00.000Z",
       "firstSeenAt": "2026-12-22T18:19:34.973Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1425859",
       "sourcePlatform": "tmdb",
@@ -307,7 +307,7 @@
       "summary": "Remain — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1425859",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -323,7 +323,7 @@
       "endsAt": "2027-02-06T00:00:00.000Z",
       "firstSeenAt": "2026-12-26T22:17:55.416Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1466228",
       "sourcePlatform": "tmdb",
@@ -333,7 +333,7 @@
       "summary": "The Comeback King — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1466228",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -349,7 +349,7 @@
       "endsAt": "2027-02-13T00:00:00.000Z",
       "firstSeenAt": "2026-12-02T22:23:05.595Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1147572",
       "sourcePlatform": "tmdb",
@@ -359,7 +359,32 @@
       "summary": "Narnia: The Magician's Nephew — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1147572",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
+    },
+    {
+      "allDay": true,
+      "descriptionLines": [
+        "Movie: K-POP: The Debut",
+        "Runtime: Unknown",
+        "Director: Benson Lee",
+        "Genre: Music, Comedy, Drama",
+        "",
+        "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden."
+      ],
+      "endsAt": "2027-02-27T00:00:00.000Z",
+      "firstSeenAt": "2026-12-29T04:29:37.334Z",
+      "kind": "release",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
+      "missingSince": null,
+      "sourceId": "1517333",
+      "sourcePlatform": "tmdb",
+      "sourceUrl": "https://www.paramount.com/movies/k-pop-the-debut",
+      "startsAt": "2027-02-26T00:00:00.000Z",
+      "status": "CONFIRMED",
+      "summary": "K-POP: The Debut — In Theatres",
+      "timezone": "America/New_York",
+      "uid": "tmdb:1517333",
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -374,7 +399,7 @@
       "endsAt": "2027-03-06T00:00:00.000Z",
       "firstSeenAt": "2026-11-24T16:20:36.379Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1497464",
       "sourcePlatform": "tmdb",
@@ -384,7 +409,7 @@
       "summary": "Gatto — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1497464",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -400,7 +425,7 @@
       "endsAt": "2027-03-13T00:00:00.000Z",
       "firstSeenAt": "2026-12-15T18:25:45.745Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1297467",
       "sourcePlatform": "tmdb",
@@ -410,7 +435,7 @@
       "summary": "The Exorcist: Martyrs — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1297467",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -425,7 +450,7 @@
       "endsAt": "2027-03-20T00:00:00.000Z",
       "firstSeenAt": "2026-11-11T00:36:54.250Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1401586",
       "sourcePlatform": "tmdb",
@@ -435,7 +460,7 @@
       "summary": "Sonic the Hedgehog 4 — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1401586",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -450,7 +475,7 @@
       "endsAt": "2027-03-27T00:00:00.000Z",
       "firstSeenAt": "2026-12-05T22:17:47.848Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1288438",
       "sourcePlatform": "tmdb",
@@ -460,7 +485,7 @@
       "summary": "Godzilla x Kong: Supernova — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1288438",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -475,7 +500,7 @@
       "endsAt": "2027-04-10T00:00:00.000Z",
       "firstSeenAt": "2026-12-28T06:33:51.456Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1397972",
       "sourcePlatform": "tmdb",
@@ -485,7 +510,7 @@
       "summary": "Panic Carefully — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1397972",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -500,7 +525,7 @@
       "endsAt": "2027-04-17T00:00:00.000Z",
       "firstSeenAt": "2026-12-22T08:21:11.858Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1718699",
       "sourcePlatform": "tmdb",
@@ -510,7 +535,7 @@
       "summary": "Not Alone — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1718699",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     },
     {
       "allDay": true,
@@ -525,7 +550,7 @@
       "endsAt": "2027-04-24T00:00:00.000Z",
       "firstSeenAt": "2026-12-23T10:19:18.382Z",
       "kind": "release",
-      "lastSeenAt": "2026-12-29T02:32:56.752Z",
+      "lastSeenAt": "2026-12-29T04:29:37.334Z",
       "missingSince": null,
       "sourceId": "1306322",
       "sourcePlatform": "tmdb",
@@ -535,11 +560,11 @@
       "summary": "Spaceballs: The New One — In Theatres",
       "timezone": "America/New_York",
       "uid": "tmdb:1306322",
-      "updatedAt": "2026-12-29T02:32:56.752Z"
+      "updatedAt": "2026-12-29T04:29:37.334Z"
     }
   ],
   "feedName": "movie-releases",
-  "generatedAt": "2026-12-29T02:32:56.752Z",
+  "generatedAt": "2026-12-29T04:29:37.334Z",
   "version": 1,
   "amcOnSaleBaseline": []
 }
